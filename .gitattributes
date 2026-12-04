@@ -1,0 +1,2 @@
+models/setfit/*.safetensors filter=lfs diff=lfs merge=lfs -text
+models/setfit/*.pkl filter=lfs diff=lfs merge=lfs -text
